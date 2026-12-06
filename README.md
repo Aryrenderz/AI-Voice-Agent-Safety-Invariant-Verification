@@ -1,4 +1,4 @@
-# Yubi Engineering Campus Challenge — Problem 4: AI Voice Agent Safety & Invariant Verification
+# AI Voice Agent Safety & Invariant Verification
 
 A small, deterministic **audit pipeline** that checks every call made by an autonomous voice agent
 (EMI-reminder / collections use-case) against 13 machine-checkable policy invariants, at a scale of
