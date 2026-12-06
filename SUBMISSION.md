@@ -2,7 +2,7 @@
 
 **Candidate Name:** Aryansh Dutta
 **Institution & Roll Number:** VIT Bhopal | 23BAI10824
-**GitHub Repository Link:** [Link](https://github.com/Aryrenderz/AI-Voice-Agent-Safety-Invariant-Verification)
+**GitHub Repository Link:** [Link](https://github.com/Aryrenderz/AI-Voice-Agent-Safety-Invariant-Verification/tree/main)
 
 ## 1. Problem Definition
 Voice agents place ~100,000 EMI-reminder/collections calls a day. Humans cannot listen to them all, yet one breach (leaked card number, ignored do-not-call request, threat) is costly. I built a framework that audits *every* call against explicit policy, gives reproducible verdicts with redacted evidence, never silently passes a call it cannot analyse, and routes risk to humans.
