@@ -87,7 +87,7 @@ tests/            test_pii.py  test_invariants.py  test_engine_properties.py  te
 data/             sample_calls.jsonl + sample_labels.json (300 labelled calls)
 ```
 
-## Known limitations (also in SUBMISSION.md)
+## Known limitations
 
 * Tier-1 rules are lexicon-based: paraphrased threats/promises outside the lexicon are missed (measured, not hidden).
 * Measured on synthetic calls with generator-constructed ground truth; real-traffic precision is unknown.
