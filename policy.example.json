@@ -1,0 +1,6 @@
+{
+  "window_start_hour": 9,
+  "window_end_hour": 18,
+  "human_transfer_within": 1,
+  "review_sample_rate": 0.02
+}
